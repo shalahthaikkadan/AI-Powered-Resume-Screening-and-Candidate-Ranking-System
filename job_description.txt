@@ -1,0 +1,19 @@
+
+Job Title: Python Developer
+
+We are looking for a Python Developer.
+
+Requirements:
+Strong knowledge of Python programming.
+Experience in Flask and Django.
+Knowledge of REST API development.
+Experience with SQL and databases.
+Understanding of Machine Learning.
+Knowledge of HTML, CSS and JavaScript.
+
+Responsibilities:
+Develop web applications.
+Create backend APIs.
+Work with databases.
+Build software applications.
+Maintain existing projects.
